@@ -1,0 +1,26 @@
+name: smart_route_tracker
+description: "Ứng dụng bản đồ định vị GPS, tìm đường đi ngắn nhất và lưu vết hành trình."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  geolocator: ^14.2.0
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  http: ^1.7.0
+  sqflite: ^2.4.7
+  path: ^1.9.1
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.6
+  provider: ^6.1.6
+  intl: ^0.20.3
+  supabase_flutter: ^2.18.5
+
+flutter:
+  uses-material-design: true
