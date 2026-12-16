@@ -2,6 +2,17 @@
 
 Ứng dụng Flutter bản đồ, định vị và lưu vết hành trình.
 
+## Ngôn ngữ của dự án
+
+Giao diện và logic Flutter dùng Dart trong `lib/`. Phần Activity Android
+của ứng dụng dùng Java tại
+`android/app/src/main/java/com/smartroute/smart_route_tracker/MainActivity.java`.
+Khi thêm mã Android native của ứng dụng, đặt mã Java trong thư mục `java/`.
+
+Gradle vẫn là công cụ build. Các file `.gradle.kts` dùng Kotlin DSL để cấu
+hình build; chúng không yêu cầu Activity phải viết bằng Kotlin. Các plugin
+Flutter bên thứ ba vẫn có thể dùng Kotlin và cần cấu hình Kotlin tương ứng.
+
 ## Chạy bằng Android Studio
 
 Môi trường đã kiểm tra: Flutter 3.50.0, Dart 3.14.0.
